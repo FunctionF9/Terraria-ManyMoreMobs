@@ -1,6 +1,7 @@
 # ManyMoreMobs
 MMMmmmmmOD for Terraria to expand the NPC entity cap beyond the default hard 200-engine limit.
 
+[[It's all AI-slop, slopped together. MIT-licensed, so go wild and do whatever.]]
 
 # Architecture Overview
 The whole mod exists to do one thing: lift Terraria's hard **200-NPC engine limit** to a configurable
@@ -51,6 +52,13 @@ It's all AI-slop, slopped together. MIT-licensed, so go wild and do whatever.
 It's all managed IL (MonoMod + reflection) — no native code. If you're building a compatibility or "bridge"
 mod, the spots that matter most are `Engine/EngineILPatcher` (what's patched), `Spawning/SlotAllocator`
 (where NPCs land) and `Spawning/NewNpcGate` (the spawn chokepoint + categories). MIT-licensed, so go wild.
+
+
+
+
+
+
+
 
 
 
